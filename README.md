@@ -199,9 +199,9 @@ These insights help businesses:
 
 Include the following:
 
-* **Overview Dashboard**
-* **Market Share Dashboard**
-* **Ratings Dashboard**
+* **Overview Dashboard** : https://github.com/gayatrijadhav25/Airbnb-Dashboard/blob/main/Overview%20Dashboard%20Screenshot.png
+* **Market Share Dashboard** 
+* **Ratings Dashboard** :
 * **Interactive Power BI Report**
 
 ---
