@@ -201,7 +201,8 @@ Include the following:
 
 * **Overview Dashboard** : https://github.com/gayatrijadhav25/Airbnb-Dashboard/blob/main/Overview%20Dashboard%20Screenshot.png
 * **Market Share Dashboard** 
-* **Ratings Dashboard** :
+* **Ratings Dashboard** :https://github.com/gayatrijadhav25/Airbnb-Dashboard/blob/main/Ratings%20Dashboard%20Screenshot.png
+
 * **Interactive Power BI Report**
 
 ---
